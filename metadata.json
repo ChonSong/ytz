@@ -1,0 +1,6 @@
+{
+  "name": "Yahtzee Trio + Gemini AI",
+  "description": "A modern 3-player Yahtzee game featuring a smart AI advisor powered by Google Gemini to help you maximize your score.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
